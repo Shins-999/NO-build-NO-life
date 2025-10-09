@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 4b9d3c99da070b7419cb7b681cbf881d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - criticalHitEffectPrefab: {fileID: 4025762244488204782, guid: aad76e4a11575c14382947a758d7930e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

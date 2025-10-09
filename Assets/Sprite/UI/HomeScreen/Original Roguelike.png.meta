@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 7b001035f71f5d04ebe79099f70e9fc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2457795844850414416
+    second: Original Roguelike_0
+  - first:
+      213: -3319852666218056376
+    second: Original Roguelike_1
+  - first:
+      213: 5834284928435428673
+    second: Original Roguelike_2
+  - first:
+      213: 3772769854038743213
+    second: Original Roguelike_3
+  - first:
+      213: 4062384080378785750
+    second: Original Roguelike_4
+  - first:
+      213: 6394199916355310700
+    second: Original Roguelike_5
+  - first:
+      213: -1562694390956333307
+    second: Original Roguelike_6
+  - first:
+      213: -2720384641498637809
+    second: Original Roguelike_7
+  - first:
+      213: 1484965348166668532
+    second: Original Roguelike_8
+  - first:
+      213: -2649414488001387837
+    second: Original Roguelike_9
+  - first:
+      213: -8944715993733732234
+    second: Original Roguelike_10
+  - first:
+      213: -6609415749452777194
+    second: Original Roguelike_11
+  - first:
+      213: -5167926680536483182
+    second: Original Roguelike_12
+  - first:
+      213: 4223471669394815481
+    second: Original Roguelike_13
+  - first:
+      213: 2603032095579421887
+    second: Original Roguelike_14
+  - first:
+      213: 3743460269853900934
+    second: Original Roguelike_15
+  - first:
+      213: -8352741045088881432
+    second: Original Roguelike_16
+  - first:
+      213: -917868580273591483
+    second: Original Roguelike_17
+  - first:
+      213: -1041023916546464689
+    second: Original Roguelike_18
+  - first:
+      213: 5370853315967640937
+    second: Original Roguelike_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Original Roguelike_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 84
+        width: 42
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0537db68c48db1220800000000000000
+      internalID: 2457795844850414416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_1
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 84
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8457073e6938de1d0800000000000000
+      internalID: -3319852666218056376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_2
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d1fc52b3b87f050800000000000000
+      internalID: 5834284928435428673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_3
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8184971329b5430800000000000000
+      internalID: 3772769854038743213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_4
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 84
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfed243ccc706830800000000000000
+      internalID: 4062384080378785750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_5
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 84
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64d03d22f2ccb850800000000000000
+      internalID: 6394199916355310700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_6
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 84
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5076d8e1bb1305ae0800000000000000
+      internalID: -1562694390956333307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_7
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 69
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a9b0fe4904f3ad0800000000000000
+      internalID: -2720384641498637809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_8
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 84
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f01d31dd18ab9410800000000000000
+      internalID: 1484965348166668532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 84
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c267e37f836b3bd0800000000000000
+      internalID: -2649414488001387837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 14
+        width: 37
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678eeb0e13cfdd380800000000000000
+      internalID: -8944715993733732234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_11
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 14
+        width: 17
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619bef0e463a644a0800000000000000
+      internalID: -6609415749452777194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_12
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 44
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29afb5d9016d748b0800000000000000
+      internalID: -5167926680536483182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_13
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 14
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9343d3b19cc9a30800000000000000
+      internalID: 4223471669394815481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_14
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 14
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcb3f346e3df1420800000000000000
+      internalID: 2603032095579421887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_15
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 0
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6800e6f184173f330800000000000000
+      internalID: 3743460269853900934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_16
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 14
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4f6a2364a151c80800000000000000
+      internalID: -8352741045088881432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_17
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 14
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bec4aa3631343f0800000000000000
+      internalID: -917868580273591483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_18
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 14
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44ef83734a8d81f0800000000000000
+      internalID: -1041023916546464689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Original Roguelike_19
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 14
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965eaf682aa198a40800000000000000
+      internalID: 5370853315967640937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Original Roguelike_0: 2457795844850414416
+      Original Roguelike_1: -3319852666218056376
+      Original Roguelike_10: -8944715993733732234
+      Original Roguelike_11: -6609415749452777194
+      Original Roguelike_12: -5167926680536483182
+      Original Roguelike_13: 4223471669394815481
+      Original Roguelike_14: 2603032095579421887
+      Original Roguelike_15: 3743460269853900934
+      Original Roguelike_16: -8352741045088881432
+      Original Roguelike_17: -917868580273591483
+      Original Roguelike_18: -1041023916546464689
+      Original Roguelike_19: 5370853315967640937
+      Original Roguelike_2: 5834284928435428673
+      Original Roguelike_3: 3772769854038743213
+      Original Roguelike_4: 4062384080378785750
+      Original Roguelike_5: 6394199916355310700
+      Original Roguelike_6: -1562694390956333307
+      Original Roguelike_7: -2720384641498637809
+      Original Roguelike_8: 1484965348166668532
+      Original Roguelike_9: -2649414488001387837
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

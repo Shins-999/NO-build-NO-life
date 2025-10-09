@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 626700fdbb1ba34499abc269751c855d, type: 3}
+  m_Name: ActiveSkill_Zangeki
+  m_EditorClassIdentifier: 
+  activeSkillName: Zangeki
+  SkillIcon: {fileID: 0}
+  skillDescription: "\u767A\u52D5\u6761\u4EF6\uFF1A\u4E00\u5B9A\u9593\u9694\n\u767A\u52D5\u5834\u6240\uFF1A\u30D7\u30EC\u30A4\u30E4\u30FC\u304B\u3089\u30DE\u30A6\u30B9\u30AB\u30FC\u30BD\u30EB\u306E\u65B9\u5411\u3078\n\u30B9\u30AD\u30EB\u7279\u6027\uFF1A\u4E00\u5B9A\u6642\u9593\u3067\u6D88\u3048\u308B\u3002\u6575\u3092\u8CAB\u901A\u3059\u308B\u3002\u30AF\u30EA\u30C6\u30A3\u30AB\u30EB\u304C\u767A\u52D5\u3059\u308B\u3002\n\u5C5E\u6027\uFF1A\u7269\u7406"
+  cooldownTime: 2
+  skillDamageMultiplier: 1
+  activeSkillDescription: 
+  attackPrefab: {fileID: 1125192260522335466, guid: 40281dc9deb97d541962bfcf0e10fdec, type: 3}
+  attackSpeed: 15
+  attackInterval: 2
+  targetTag: Enemy
